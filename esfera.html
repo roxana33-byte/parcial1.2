@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esfera</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="container">
+    <h1>Esfera</h1>
+    <button onclick="calcularEsfera()">Calcular Área</button>
+    <p id="resultado"></p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Sphere_-_black_simple.svg/768px-Sphere_-_black_simple.svg.png" alt="Esfera">
+    <br><a href="index.html">Volver al Menú</a>
+</div>
+<script>
+function calcularEsfera(){
+    let radio = parseFloat(prompt("Ingrese el radio:"));
+    const pi = 3.1416;
+    let area = 4 * pi * (radio * radio);
+    document.getElementById("resultado").textContent = `Área: ${area.toFixed(2)}`;
+}
+</script>
+</body>
+</html>

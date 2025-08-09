@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vector</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="container">
+    <h1>Vector</h1>
+    <button onclick="ingresarVector()">Ingresar 10 números y mostrarlos en orden inverso</button>
+    <p id="resultado"></p>
+    <br><a href="index.html">Volver al Menú</a>
+</div>
+<script>
+function ingresarVector(){
+    let numeros = [];
+    for(let i=0; i<10; i++){
+        let num = Number(prompt(`Ingrese el número ${i+1}:`));
+        numeros.push(num);
+    }
+    let inverso = numeros.reverse();
+    document.getElementById("resultado").textContent = `Orden inverso: ${inverso.join(", ")}`;
+}
+</script>
+</body>
+</html>

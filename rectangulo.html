@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rectángulo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="container">
+    <h1>Rectángulo</h1>
+    <button onclick="calcularRectangulo()">Calcular Área y Perímetro</button>
+    <p id="resultado"></p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Rectangle_example.svg/768px-Rectangle_example.svg.png" alt="Rectángulo">
+    <br><a href="index.html">Volver al Menú</a>
+</div>
+<script>
+function calcularRectangulo(){
+    let base = parseFloat(prompt("Ingrese la base:"));
+    let altura = parseFloat(prompt("Ingrese la altura:"));
+    let area = base * altura;
+    let perimetro = 2 * (base + altura);
+    document.getElementById("resultado").textContent = `Área: ${area}, Perímetro: ${perimetro}`;
+}
+</script>
+</body>
+</html>

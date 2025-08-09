@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triángulo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="container">
+    <h1>Triángulo</h1>
+    <button onclick="calcularTriangulo()">Calcular Área</button>
+    <p id="resultado"></p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Triangle_-_black_simple.svg/768px-Triangle_-_black_simple.svg.png" alt="Triángulo">
+    <br><a href="index.html">Volver al Menú</a>
+</div>
+<script>
+function calcularTriangulo(){
+    let base = parseFloat(prompt("Ingrese la base:"));
+    let altura = parseFloat(prompt("Ingrese la altura:"));
+    let area = (base * altura) / 2;
+    document.getElementById("resultado").textContent = `Área: ${area}`;
+}
+</script>
+</body>
+</html>

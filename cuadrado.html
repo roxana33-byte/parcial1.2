@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuadrado</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="container">
+    <h1>Cuadrado</h1>
+    <button onclick="calcularCuadrado()">Calcular Área y Perímetro</button>
+    <p id="resultado"></p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Square_-_black_simple.svg/768px-Square_-_black_simple.svg.png" alt="Cuadrado">
+    <br><a href="index.html">Volver al Menú</a>
+</div>
+<script>
+function calcularCuadrado(){
+    let lado = parseFloat(prompt("Ingrese el lado del cuadrado:"));
+    let area = lado * lado;
+    let perimetro = 4 * lado;
+    document.getElementById("resultado").textContent = `Área: ${area}, Perímetro: ${perimetro}`;
+}
+</script>
+</body>
+</html>
